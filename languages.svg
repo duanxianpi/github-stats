@@ -134,7 +134,7 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3572A5; 
-  width: 77.387%;
+  width: 77.386%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
   width: 11.810%;
@@ -169,10 +169,10 @@ div.ellipsis {
   background-color: #89e051; 
   width: 0.044%;
 " class="progress-item"></span><span style="
-  background-color: #555555; 
-  width: 0.040%;
-" class="progress-item"></span><span style="
   background-color: #00ADD8; 
+  width: 0.042%;
+" class="progress-item"></span><span style="
+  background-color: #555555; 
   width: 0.040%;
 " class="progress-item"></span><span style="
   background-color: #3d8137; 
@@ -400,22 +400,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #555555;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">C</span>
-  <span class="percent">0.04%</span>
-</li>
-<li style="animation-delay: 2100ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #00ADD8;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -426,6 +410,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Go Template</span>
+  <span class="percent">0.04%</span>
+</li>
+<li style="animation-delay: 2100ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #555555;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">C</span>
   <span class="percent">0.04%</span>
 </li>
 <li style="animation-delay: 2250ms;">
